@@ -61,7 +61,7 @@
 ### Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="Databases"/>
+  <img src="https://skillicons.dev/icons?i=mysql"/>
 </p>
 
 ### AI / Machine Learning
