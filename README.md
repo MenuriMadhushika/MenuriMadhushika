@@ -80,6 +80,14 @@ React · Spring Boot · FastAPI · Python · PyTorch · MySQL · Docker
 
 [View the AyurAI repository](https://github.com/MenuriMadhushika/ayur-ai)
 
+### 🌐 Methu Rathnayaka — WordPress Client Website
+
+Developed a responsive WordPress blog for a client, customizing the Astra theme, navigation, and content management. Integrated plugins and applied basic SEO practices.
+
+**Built with:** WordPress · Astra · XAMPP · SEO
+
+[View the repository](https://github.com/MenuriMadhushika/wordpress-blog-project)
+
 ---
 
 ## 📚 Currently Learning & Improving
