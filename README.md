@@ -1,33 +1,22 @@
-<h1 align="center">
-  Hi 👋, I'm Menuri Madhushika
-</h1>
+# Hi 👋, I'm Menuri Madhushika
 
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Engineering+Undergraduate;Full-Stack+Development+Enthusiast;Learning+%E2%80%A2+Building+%E2%80%A2+Improving"
-    alt="Typing SVG"
-  />
-</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Engineering+Undergraduate;Full-Stack+Development+Enthusiast;Learning+%E2%80%A2+Building+%E2%80%A2+Improving)](https://git.io/typing-svg)
 
-<p align="center">
-  <b>BSc (Hons) Software Engineering Undergraduate at NSBM Green University, Sri Lanka 🇱🇰</b>
-</p>
+**BSc (Hons) Software Engineering undergraduate at NSBM Green University, Sri Lanka 🇱🇰**
 
-<p align="center">
-  Interested in Full-Stack Development, Web Development, Mobile Applications and AI-integrated software.
-</p>
+Interested in full-stack development, web development, mobile applications, and AI-integrated software.
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🎓 BSc (Hons) Software Engineering Undergraduate
+- 🎓 BSc (Hons) Software Engineering undergraduate
 - 🏫 NSBM Green University
-- 💻 Interested in **Full-Stack & Web Development**
-- 📱 Exploring **Mobile Application Development with Flutter**
-- 🤖 Interested in **AI/ML integration with software applications**
+- 💻 Interested in full-stack and web development
+- 📱 Exploring mobile application development with Flutter
+- 🤖 Interested in AI/ML integration with software applications
 - 🛠️ Enjoy building practical software projects
-- 🎯 Preparing for a **Software Engineering Internship**
+- 🎯 Seeking a software engineering internship
 - 📍 Sri Lanka 🇱🇰
 
 ---
@@ -35,48 +24,27 @@
 ## 🛠️ Tech Stack
 
 ### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,c,cs,js,dart" alt="Programming Languages"/>
-</p>
+![Java](https://skillicons.dev/icons?i=java) ![Python](https://skillicons.dev/icons?i=python) ![C](https://skillicons.dev/icons?i=c) ![C#](https://skillicons.dev/icons?i=cs) ![JavaScript](https://skillicons.dev/icons?i=js) ![Dart](https://skillicons.dev/icons?i=dart)
 
 ### Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,html,css" alt="Frontend Technologies"/>
-</p>
+![React](https://skillicons.dev/icons?i=react) ![Vite](https://skillicons.dev/icons?i=vite) ![HTML](https://skillicons.dev/icons?i=html) ![CSS](https://skillicons.dev/icons?i=css)
 
 ### Backend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,fastapi" alt="Backend Technologies"/>
-</p>
+![Spring](https://skillicons.dev/icons?i=spring) ![FastAPI](https://skillicons.dev/icons?i=fastapi)
 
 ### Mobile Development
+![Flutter](https://skillicons.dev/icons?i=flutter) ![Dart](https://skillicons.dev/icons?i=dart)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart" alt="Mobile Development"/>
-</p>
-
-### Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql"/>
-</p>
+### Database
+![MySQL](https://skillicons.dev/icons?i=mysql)
 
 ### AI / Machine Learning
+![PyTorch](https://skillicons.dev/icons?i=pytorch)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch"/>
-</p>
-
-`PyTorch` `TorchVision` `Transfer Learning` `Image Classification`
+`PyTorch` · `TorchVision` · `Transfer Learning` · `Image Classification`
 
 ### Tools & Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,docker,vscode,idea,androidstudio" alt="Development Tools"/>
-</p>
+![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![Postman](https://skillicons.dev/icons?i=postman) ![Docker](https://skillicons.dev/icons?i=docker) ![VS Code](https://skillicons.dev/icons?i=vscode) ![IntelliJ IDEA](https://skillicons.dev/icons?i=idea) ![Android Studio](https://skillicons.dev/icons?i=androidstudio)
 
 ---
 
@@ -84,12 +52,12 @@
 
 ### 🌿 AyurAI — AI-Powered Ayurvedic Skincare Platform
 
-**AyurAI** is a full-stack AI-integrated skincare web application that combines machine learning with Ayurvedic-inspired personalized skincare guidance.
+AyurAI is a full-stack, AI-integrated skincare web application that combines machine learning with Ayurvedic-inspired personalized skincare guidance.
 
-AyurAI incorporates work on **two AI-powered image classification components**:
+It includes two image classification components:
 
-- 🔬 **Acne Severity Classification** — Mild, Moderate, Severe & Very Severe
-- 🧴 **Skin Type Classification** — Normal, Oily, Dry, Combination & Sensitive
+- 🔬 **Acne severity classification** — Mild, Moderate, Severe, and Very Severe
+- 🧴 **Skin type classification** — Normal, Oily, Dry, Combination, and Sensitive
 
 ### Key Features
 
@@ -97,7 +65,7 @@ AyurAI incorporates work on **two AI-powered image classification components**:
 - Acne severity analysis
 - Skin type classification
 - Dosha assessment
-- Personalized overall results
+- Personalized results
 - Ayurvedic home-remedy guidance
 - JWT-based user authentication
 - User profiles
@@ -106,48 +74,34 @@ AyurAI incorporates work on **two AI-powered image classification components**:
 
 ### Built With
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,spring,fastapi,python,pytorch,mysql,docker" alt="AyurAI Technologies"/>
-</p>
+React · Spring Boot · FastAPI · Python · PyTorch · MySQL · Docker
 
-**Status:** Completed.
+**Status:** Completed
+
+[View the AyurAI repository](https://github.com/MenuriMadhushika/ayur-ai)
 
 ---
 
 ## 📚 Currently Learning & Improving
 
-- Full-Stack Web Development
-- Java & Spring Boot
+- Full-stack web development
+- Java and Spring Boot
 - React
-- Flutter Mobile Development
-- AI Integration with Web Applications
-- Advanced Database Management
-- Software Quality Assurance
-- Information Assurance & Security
-- Software Engineering Best Practices
+- Flutter mobile development
+- AI integration with web applications
+- Advanced database management
+- Software quality assurance
+- Information assurance and security
+- Software engineering best practices
 
 ---
 
 ## 🤝 Let's Connect
 
-<p align="center">
-
-<a href="https://www.linkedin.com/in/menuri-madhushika-263239314">
-  <img src="https://img.shields.io/badge/LinkedIn-Menuri%20Madhushika-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<a href="mailto:menurimadhushika@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
-<a href="https://github.com/MenuriMadhushika">
-  <img src="https://img.shields.io/badge/GitHub-MenuriMadhushika-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Menuri%20Madhushika-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/menuri-madhushika-263239314)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:menurimadhushika@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-MenuriMadhushika-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MenuriMadhushika)
 
 ---
 
-<h3 align="center">
-  ✨ Learning Today • Building for Tomorrow 🚀
-</h3>
+### ✨ Learning Today · Building for Tomorrow 🚀
