@@ -84,8 +84,6 @@
 
 ### 🌿 AyurAI — AI-Powered Ayurvedic Skincare Platform
 
-> 🚧 **Ongoing Project**
-
 **AyurAI** is a full-stack AI-integrated skincare web application that combines machine learning with Ayurvedic-inspired personalized skincare guidance.
 
 AyurAI incorporates work on **two AI-powered image classification components**:
@@ -112,7 +110,7 @@ AyurAI incorporates work on **two AI-powered image classification components**:
   <img src="https://skillicons.dev/icons?i=react,vite,spring,fastapi,python,pytorch,mysql,docker" alt="AyurAI Technologies"/>
 </p>
 
-**Status:** 🚧 Under active development and continuous improvement.
+**Status:** Completed.
 
 ---
 
