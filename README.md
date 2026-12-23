@@ -57,13 +57,11 @@ AyurAI is a full-stack, AI-integrated skincare web application that combines mac
 It includes two image classification components:
 
 - 🔬 **Acne severity classification** — Mild, Moderate, Severe, and Very Severe
-- 🧴 **Skin type classification** — Normal, Oily, Dry, Combination, and Sensitive
 
 ### Key Features
 
 - AI-powered skin scanning
 - Acne severity analysis
-- Skin type classification
 - Dosha assessment
 - Personalized results
 - Ayurvedic home-remedy guidance
